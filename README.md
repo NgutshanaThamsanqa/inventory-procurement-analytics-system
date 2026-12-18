@@ -25,22 +25,28 @@ The project aims to transform operational datasets into meaningful business insi
 - PivotTables and PivotCharts
 - Conditional Formatting
 
+
 ## Data Sources
 
-The system uses three synthetic datasets:
+The system uses five synthetic datasets representing a simulated South African wholesale distribution business.
 
 | Dataset | Description |
 |---|---|
-| `inventory_data.csv` | Product inventory and stock information |
-| `procurement_data.csv` | Purchase orders, supplier deliveries and purchasing costs |
-| `sales_demand.csv` | Historical product sales and demand |
+| `products.csv` | Product reference information, including product names and categories |
+| `suppliers.csv` | Supplier reference information |
+| `inventory_data.csv` | Product stock levels, warehouse locations, unit costs and replenishment thresholds |
+| `procurement_data.csv` | Purchase orders, supplier deliveries, quantities and purchasing costs |
+| `sales_demand.csv` | Historical product sales, quantities sold, selling prices and sales regions |
+
+All datasets are synthetically generated for educational and portfolio demonstration purposes.
 
 ## Project Components
 
-1. Inventory Performance Analysis
-2. Procurement Performance Analysis
-3. Demand and Replenishment Analysis
-4. Interactive Management Dashboard
+1. Data Profiling and Quality Assessment
+2. Inventory Performance Analysis
+3. Procurement Performance Analysis
+4. Sales Demand and Replenishment Analysis
+5. Interactive Management Dashboard
 
 ## Project Status
 
